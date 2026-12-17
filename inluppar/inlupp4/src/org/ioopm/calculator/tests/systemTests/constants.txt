@@ -1,0 +1,7 @@
+pi
+pi * 2
+e
+3 = pi
+(2 = q) + (3 = pi)
+q
+Quit

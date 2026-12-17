@@ -1,0 +1,16 @@
+? Error, reassignment to variables:
+    2.0 = x
+    1.0 = x
+? x
+? Error, reassignment to variables:
+    1.0 = x
+    1.0 = x
+? Error, reassignment to variables:
+    1.0 = x = x
+    1.0 = x
+? 3.0
+? 1.0
+? 2.0
+? 2.0
+? 2.0
+? 

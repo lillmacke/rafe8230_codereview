@@ -54,3 +54,5 @@ dkms.conf
 *.exe
 hash_table_tests
 unit_tests
+
+*:Zone.Identifier

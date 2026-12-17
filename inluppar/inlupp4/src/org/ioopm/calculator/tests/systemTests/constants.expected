@@ -1,0 +1,11 @@
+? 3.141592653589793
+? 6.283185307179586
+? 2.718281828459045
+? Error, assignments to named constants:
+    3.0 = pi
+? Error, assignments to named constants:
+    3.0 = pi
+? q
+? 6
+4
+3
